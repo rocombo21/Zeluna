@@ -46,6 +46,24 @@ function RootNavigation() {
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="auth" />
         <Stack.Screen name="onboarding" />
+        <Stack.Screen
+          name="anchor-kit"
+          options={{
+            headerShown: true,
+            title: 'Kit de Ancoragem',
+            headerStyle: { backgroundColor: Colors.background },
+            headerTintColor: Colors.textPrimary,
+          }}
+        />
+        <Stack.Screen
+          name="library"
+          options={{
+            headerShown: true,
+            title: 'Biblioteca',
+            headerStyle: { backgroundColor: Colors.background },
+            headerTintColor: Colors.textPrimary,
+          }}
+        />
       </Stack>
     </>
   );
